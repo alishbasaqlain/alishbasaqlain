@@ -1,20 +1,24 @@
-# Alishba Saqlain
+<div align="center">
+  <img src="assets/creative-banner.svg" width="100%" alt="Alishba Saqlain — software engineering at McMaster; applied AI, automation and systems" />
+</div>
 
-Software engineering student at McMaster University, Canada.
+### A little about me
 
-I'm interested in how businesses work and where software can take repetitive work off someone's desk. Lately, I've been building document-processing tools, checking extracted data against expected results and finding ways to lower API costs.
+I'm a software engineering student at McMaster University. Outside class, I build automation tools for businesses, read about new developments in AI, and experiment with ways to make software cheaper and more reliable to run.
 
-![Illustrative document processing workflow, with human review and revalidation](assets/workflow.svg)
+I'm curious about the business side of technology too. I want to understand a problem well enough to know whether it needs software in the first place.
 
-## What I'm working on
+<img src="assets/interest-map.svg" width="100%" alt="My interests: AI systems, business automation and software engineering, connected through testing, reliability and cost" />
 
-- Document intelligence: extraction, classification and validation.
-- AI agents: tool integration, evaluation and failure handling.
-- Software infrastructure: testing, Docker and local-first applications.
+### Languages & tools
 
-I work with Python, Git and Docker on my automation and development projects.
+[![Python, C, Java, Git, Docker, VS Code](https://skillicons.dev/icons?i=python,c,java,git,docker,vscode)](https://github.com/tandpfun/skill-icons)
 
-## Plans for 2027
+### My 2027 list
 
-I want to publish my own open-source tools, learn more about AI infrastructure and build an automation business. I'm also interested in writing about the technical decisions behind my projects, especially when the first approach doesn't work.
+- [ ] Publish my first original open-source tool.
+- [ ] Build and benchmark an AI agent evaluation project.
+- [ ] Learn more about infrastructure and deploying software.
+- [ ] Build an automation business of my own.
+- [ ] Write about what I learn, including the things that break.
 
