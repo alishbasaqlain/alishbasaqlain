@@ -1,22 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="182" viewBox="0 0 800 182" role="img" aria-labelledby="title desc">
-<title id="title">A document automation workflow</title>
-<desc id="desc">Documents pass through extraction and validation. Uncertain results go to human review before verified output is produced.</desc>
-<rect width="800" height="182" rx="10" fill="#E9EFF6"/>
-<g font-family="Arial, Helvetica, sans-serif" fill="#23364E">
-<text x="24" y="29" font-size="14" font-weight="bold">A workflow I keep coming back to</text>
-<g stroke="#597493" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M145 77H185m-6-5 6 5-6 5M305 77H345m-6-5 6 5-6 5M465 77H655m-6-5 6 5-6 5"/>
-<path d="M405 100V139H505m-6-5 6 5-6 5M625 139H712V101m-5 6 5-6 5 6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="224" viewBox="0 0 760 224" role="img" aria-labelledby="title desc">
+<title id="title">Document processing, with a review loop</title>
+<desc id="desc">Documents are extracted and checked against rules. Verified results become output. Uncertain results are sent for human review and checked again.</desc>
+<rect x="0.5" y="0.5" width="759" height="223" rx="10" fill="#F2F5FA" stroke="#CBD5E1"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="24" y="31" font-size="17" font-weight="700" fill="#21334B">From a document to a verified result</text>
+<path d="M24 45H736" stroke="#CBD5E1"/>
+<g fill="none" stroke="#58718F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M154 90H184l-6-5m6 5-6 5M308 90H338l-6-5m6 5-6 5M482 90H602l-6-5m6 5-6 5"/>
+<path d="M377 115V167H422l-6-5m6 5-6 5"/>
+<path d="M562 167H582V132H444V115l-5 6m5-6 5 6" stroke="#806A91" stroke-dasharray="4 4"/>
 </g>
-<g fill="#FFFFFF" stroke="#A7B8CC" stroke-width="1.2">
-<rect x="25" y="55" width="120" height="44" rx="5"/>
-<rect x="185" y="55" width="120" height="44" rx="5"/>
-<rect x="345" y="55" width="120" height="44" rx="5"/>
-<rect x="655" y="55" width="120" height="44" rx="5"/>
-<rect x="505" y="117" width="120" height="44" rx="5" fill="#D5E2F0" stroke="#597493"/>
+<g fill="#FFFFFF" stroke="#A3B5CA" stroke-width="1.2">
+<rect x="24" y="65" width="130" height="50" rx="5"/>
+<rect x="184" y="65" width="124" height="50" rx="5"/>
+<rect x="338" y="65" width="144" height="50" rx="5"/>
+<rect x="602" y="65" width="134" height="50" rx="5" fill="#DCEAE8" stroke="#8AAEAA"/>
+<rect x="422" y="145" width="140" height="44" rx="5" fill="#E9E2F1" stroke="#A28DB5"/>
 </g>
-<g text-anchor="middle" font-size="14" font-weight="bold">
-<text x="85" y="82">Documents</text><text x="245" y="82">Extract</text><text x="405" y="82">Validate</text><text x="715" y="82">Output</text><text x="565" y="144">Human review</text>
+<g text-anchor="middle" font-size="16" font-weight="600" fill="#21334B">
+<text x="89" y="96">Documents</text><text x="246" y="96">Extract</text><text x="410" y="96">Validate</text><text x="669" y="96">Output</text><text x="492" y="173">Human review</text>
 </g>
-<g font-size="11" fill="#435F7B"><text x="518" y="68">Verified</text><text x="416" y="130">Uncertain</text></g>
-</g></svg>
+<g font-size="12" fill="#405A76">
+<text x="517" y="79">Verified</text><text x="365" y="155" text-anchor="end">Needs review</text>
+<text x="503" y="125" fill="#665276">Recheck</text>
+</g>
+<text x="24" y="207" font-size="12" fill="#405A76">Illustrative workflow / review before release</text>
+</g>
+</svg>
