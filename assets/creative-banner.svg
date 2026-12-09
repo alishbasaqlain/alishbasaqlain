@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title description">
+<title id="title">Alishba Saqlain — software engineering, AI and automation</title>
+<desc id="description">A colorful illustrated developer workspace with a laptop, code, coffee, notebook and tiny automation robot.</desc>
+<rect width="960" height="320" rx="22" fill="#292549"/>
+<path d="M0 242Q149 203 298 262T595 272T960 220V298Q960 320 938 320H22Q0 320 0 298Z" fill="#39345B"/>
+<g fill="#C6BCFA" opacity=".55"><circle cx="37" cy="36" r="3"/><circle cx="469" cy="54" r="3"/><circle cx="527" cy="236" r="3"/><circle cx="906" cy="38" r="3"/><circle cx="924" cy="237" r="3"/></g>
+<g stroke="#F9DB8C" stroke-width="2.5" stroke-linecap="round"><path d="M481 96v18m-9-9h18M882 86v20m-10-10h20M539 36v12m-6-6h12"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="54" y="77" fill="#C3B9F7" font-size="19">Hello, I'm</text>
+<text x="50" y="133" fill="#FFF5ED" font-size="53" font-weight="700">Alishba</text>
+<text x="50" y="187" fill="#FFC0B0" font-size="53" font-weight="700">Saqlain.</text>
+<text x="54" y="224" font-size="21" fill="#F0E9FF">Software engineering at McMaster</text>
+<text x="54" y="253" font-size="18" fill="#A8E7D5">Applied AI / Automation / Systems</text>
+</g>
+<!-- illustrated desk -->
+<g stroke="#1C1935" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<rect x="553" y="265" width="361" height="12" rx="6" fill="#C6B4F3"/>
+<!-- notebook -->
+<path d="M563 237l77-15 23 29-79 14Z" fill="#F8D584"/>
+<path d="M584 246l52-10m-45 17 42-8" stroke="#8F6A61" stroke-width="2"/>
+<path d="M574 230l18 27" stroke="#8F6A61"/>
+<!-- laptop -->
+<rect x="614" y="68" width="218" height="158" rx="12" fill="#C1B7EE"/>
+<rect x="626" y="81" width="194" height="130" rx="5" fill="#201E39"/>
+<circle cx="635" cy="91" r="2.5" fill="#FFAAAC" stroke="none"/><circle cx="644" cy="91" r="2.5" fill="#FBD68F" stroke="none"/><circle cx="653" cy="91" r="2.5" fill="#9DE5D0" stroke="none"/>
+<path d="M627 101h192" stroke="#474464" stroke-width="1.5"/>
+<g stroke-width="5"><path d="M642 119h40m-30 14h59m-69 29h40" stroke="#C3B9F7"/><path d="M689 119h30m-1 14h22m-88 14h46" stroke="#F4AAAD"/><path d="M706 147h48m-102 29h53m-63 14h28" stroke="#9DE5D0"/></g>
+<g fill="none" stroke="#FBD68F" stroke-width="2"><path d="M765 116l-10 10 10 10m14-20 10 10-10 10m-5-23-5 26"/></g>
+<path d="M614 225h218l30 19q0 9-12 9H599q-10 0-10-9Z" fill="#E0D8FA"/>
+<path d="M691 235h62l6 8h-74Z" fill="#A8A1CF" stroke-width="1.5"/>
+<!-- cup -->
+<path d="M869 209h32l-4 46h-24Z" fill="#F4AAAD"/><path d="M900 218h8q12 9 0 20h-9" fill="none" stroke="#F4AAAD" stroke-width="6"/>
+<path d="M878 194q-9-9 0-17m13 19q-9-9 0-17" fill="none" stroke="#F9E6C4" stroke-width="2.5"/>
+<!-- robot -->
+<path d="M558 108V94" stroke="#A8E7D5"/><circle cx="558" cy="90" r="5" fill="#FFD58C"/>
+<rect x="530" y="108" width="57" height="42" rx="12" fill="#A8E7D5"/>
+<rect x="540" y="119" width="37" height="20" rx="7" fill="#292549"/>
+<g fill="#F9E6C4" stroke="none"><circle cx="550" cy="129" r="3"/><circle cx="567" cy="129" r="3"/></g>
+<path d="M548 151v8h21v-8" fill="#C6B4F3"/>
+<path d="M540 160h37l8 28h-53Z" fill="#C6B4F3"/><path d="M546 174h24" stroke="#6C5F95" stroke-width="2"/>
+<path d="M540 160l-12 12m49-12 12 12m-46 16-6 8m32-8 6 8" fill="none" stroke="#A8E7D5" stroke-width="4"/>
+</g>
+<g fill="#FFC0B0"><path d="M853 37l8 10-8 10-8-10Z"/><path d="M510 193l5 7-5 7-5-7Z"/></g>
+</svg>
