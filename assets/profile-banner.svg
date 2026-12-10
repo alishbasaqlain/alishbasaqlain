@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Alishba Saqlain — Software engineering at McMaster</title>
+<desc id="desc">Dark charcoal banner with lavender circuitry, a warm coral accent and a custom AS monogram.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151824"/><stop offset="1" stop-color="#252239"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D5C4FF"/><stop offset="1" stop-color="#F6B9AA"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#C5BAE6" opacity=".14"/></pattern>
+ <clipPath id="clip"><rect x="1" y="1" width="1198" height="318" rx="15"/></clipPath>
+</defs>
+<rect x="1" y="1" width="1198" height="318" rx="15" fill="url(#bg)" stroke="#4B4760" stroke-width="2"/>
+<g clip-path="url(#clip)">
+<rect x="690" width="510" height="320" fill="url(#dots)"/>
+<g stroke="#A89AD2" stroke-width="1.5" fill="none" opacity=".3">
+<path d="M720 0v42l50 50h112l43-43h275M663 0v62l81 81h113l52-52h291M720 320v-38l52-52h121l67 67h240M664 320v-65l85-85h100l54 54h297M780 0v30l33 33h69M820 320v-38l-25-25"/>
+<path d="M1047 0v27l36 36h117M1080 320v-36l31-31h89"/>
+</g>
+<g fill="#CBB7FF" opacity=".85"><circle cx="770" cy="92" r="4"/><circle cx="857" cy="143" r="4"/><circle cx="772" cy="230" r="4"/><circle cx="903" cy="224" r="4"/><circle cx="1083" cy="63" r="4"/></g>
+<rect x="49" y="53" width="35" height="4" rx="2" fill="#F6B9AA"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="49" y="88" font-size="17" font-weight="700" letter-spacing="3" fill="#C5B6EF">HELLO, I'M</text>
+<text x="45" y="158" font-size="65" font-weight="700" letter-spacing="-2" fill="#F7F5FC">Alishba Saqlain</text>
+<text x="49" y="203" font-size="25" fill="#DCD7EB">Software Engineering @ McMaster</text>
+<text x="49" y="249" font-size="18" letter-spacing=".5" fill="#BEB5D3">Applied AI  /  Business Automation  /  Software Systems</text>
+</g>
+<g transform="translate(956 160)">
+<circle r="92" fill="#1A1B2B" stroke="#72638F" stroke-width="2"/>
+<circle r="77" fill="none" stroke="#443E59" stroke-width="1.5" stroke-dasharray="3 7"/>
+<path d="M-52 42L-22-43H-8L23 42H5L-2 19H-32L-39 42ZM-27 4H-7L-17-26Z" fill="url(#accent)" fill-rule="evenodd"/>
+<path d="M54-29C47-39 36-44 24-44c-19 0-31 11-31 26 0 12 7 19 22 24l12 4c10 3 14 7 14 13 0 8-7 13-18 13-10 0-19-5-26-12l-10 12c10 12 22 17 36 17 21 0 35-12 35-30 0-13-8-21-24-26l-11-3c-10-3-14-6-14-12 0-7 6-11 15-11 9 0 16 4 22 10Z" fill="#F7F5FC" transform="translate(18 -1) scale(.84)"/>
+</g>
+</g></svg>
