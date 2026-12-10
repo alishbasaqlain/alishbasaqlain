@@ -1,49 +1,59 @@
+![Alishba Saqlain — Software Engineering at McMaster University](assets/profile-banner.svg)
+
 # Alishba Saqlain
 
-**Software Engineering @ McMaster University · Applied AI, automation & software systems**
+### 💫 About me
 
-<div align="center">
-  <img src="assets/creative-banner.svg" width="100%" alt="Alishba Saqlain — McMaster software engineering student, applied AI and automation" />
-</div>
+- 🎓 Software Engineering student at McMaster University, Ontario, Canada.
+- 🔭 Currently building automation software for document-heavy business workflows and experimenting with micro-SaaS.
+- 🌱 Exploring AI agents, software architecture, testing and deployment.
+- ⚡ I like the business side of engineering just as much as the technical side — figuring out what is worth building, what it costs to run and whether it actually saves someone time.
 
-I'm a software engineering student at McMaster University in Ontario, Canada. Outside class, I build tools that take repetitive work out of business operations. I'm particularly interested in document-heavy workflows, reliable AI systems and the economics of running software.
+### 🌐 Connect
 
-I enjoy the process of turning a messy real-world problem into clear requirements, building a solution and testing it against the cases where it is most likely to fail.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alishbasaqlain/) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alishbasaqlain)
 
-## Selected projects
+## 🚀 What I'm building
 
-| Project | What I'm working on |
+| Project | Focus |
 | :--- | :--- |
-| **Immigration workflow automation** | Document extraction, PDF form population and validation, with review checkpoints for incomplete or uncertain information. |
-| **Document organization system** | Local document classification, file naming and case-package preparation, with human review for ambiguous assignments. |
-| **MicroSaaS Studio** · In development | A reusable foundation for small subscription-based business tools, starting with recurring client-document requests and follow-ups. |
+| **Immigration workflow automation** | Document extraction, PDF form filling, validation and review workflows. |
+| **Intelligent document organizer** | Local document classification, file naming and case-package preparation. |
+| **MicroSaaS Studio** | Reusable infrastructure for small subscription-based business tools. Currently in development. |
 
-Commercial source code and client information are kept private. These descriptions outline the engineering work, not a claim that every system is production-ready.
+*Commercial repositories are private.*
 
-## Engineering interests
+## 💻 Tech stack
 
-<img src="assets/interest-map.svg" width="100%" alt="Engineering interests: AI systems, business automation and software architecture, connected by testing, reliability and cost" />
+**Languages**
 
-I'm especially interested in:
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-004482?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C Sharp](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
-- Designing reliable workflows around AI, with explicit validation and human review.
-- Reducing processing costs by using deterministic logic where it works better than an AI call.
-- Requirements engineering, automated testing and failure recovery.
+**Frameworks & development**
 
-## Languages & tools
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logoColor=white)
 
-[![Python, C, Java, Git, Docker and VS Code](https://skillicons.dev/icons?i=python,c,java,git,docker,vscode)](https://github.com/tandpfun/skill-icons)
+## 📊 GitHub activity
 
-**Languages:** Python · C · Java  
-**Development:** Git · Docker · VS Code  
-**Areas of practice:** API integration · Document processing · Software requirements · Automated testing
+<p align="center">
+  <a href="https://github.com/alishbasaqlain">
+    <img src="https://streak-stats.demolab.com?user=alishbasaqlain&amp;theme=tokyonight&amp;hide_border=true&amp;date_format=j%20M%5B%20Y%5D" width="470" alt="Alishba Saqlain's GitHub contribution streak" />
+  </a>
+</p>
 
-## What I'm learning next
-
-- Building and evaluating AI agents against repeatable test cases.
-- Deploying and operating small software products.
-- Publishing original open-source tools and documenting the engineering decisions behind them.
-
----
-
-Based in Ontario, Canada · [GitHub repositories](https://github.com/alishbasaqlain?tab=repositories)
+<p align="center"><sub><a href="https://github.com/alishbasaqlain?tab=repositories">Repositories</a> · <a href="https://www.linkedin.com/in/alishbasaqlain/">LinkedIn</a></sub></p>
