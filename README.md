@@ -13,6 +13,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alishbasaqlain/) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alishbasaqlain)
 
+📫 **Reach me at:** [saqlaina@mcmaster.ca](mailto:saqlaina@mcmaster.ca)
+
 ## 🚀 What I'm building
 
 | Project | Focus |
