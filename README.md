@@ -1,23 +1,37 @@
-# Alishba Saqlain
+[![Alishba Saqlain · Software Engineering at McMaster University. The three rings plot order ID errors in my OCR experiment.](assets/ocr-plot.svg)](https://alishbasaqlain.github.io/edge-workload-bench/)
 
-I study software engineering at McMaster University. I build full-stack tools for people who spend part of their day checking one document against another.
+I’m a software engineering student at McMaster. I build full-stack tools for people who spend part of their day checking one document against another.
+
+[LinkedIn](https://www.linkedin.com/in/alishbasaqlain/) · [saqlaina@mcmaster.ca](mailto:saqlaina@mcmaster.ca) · [GitHub activity](#github-activity)
 
 ## [Waybill Review](https://alishbasaqlain.github.io/waybill-review/)
 
-A freight bill can have the right total and two wrong charges. Waybill checks the freight rate and waiting time separately. Try sample invoice **8842** to see how a dock receipt changes the bill by **$120**.
+A freight invoice can have the right total and two wrong charges. I built a review desk that checks each charge against the purchase order and dock receipt. On sample invoice **8842**, the receipt reveals a **CAD 120 overcharge** for waiting time.
 
-[Try the desk](https://alishbasaqlain.github.io/waybill-review/) · [Source code (Python, SQLite, JavaScript)](https://github.com/alishbasaqlain/waybill-review) · [10,000-invoice test](https://github.com/alishbasaqlain/waybill-review/blob/main/tests/test_volume.py)
+**[Try the demo](https://alishbasaqlain.github.io/waybill-review/)** · [Python, SQLite & JavaScript](https://github.com/alishbasaqlain/waybill-review) · [10,000-invoice test](https://github.com/alishbasaqlain/waybill-review/blob/main/tests/test_volume.py)
 
 ## [Edge Workload Bench](https://alishbasaqlain.github.io/edge-workload-bench/)
 
-I started with a question about laptop performance and ended up looking at the difference between `0` and `O`. At 24 px, Tesseract averaged **99.80% text similarity** but misread **5 of 24 order IDs** in a synthetic batch. Switch to 16 px and see what happens to the first one.
+I set out to benchmark my laptop and ended up chasing the difference between `0` and `O`. At 24 px, Tesseract averaged **99.80% text similarity** but misread **5 of 24 order IDs**. Try switching the first order to 16 px.
 
-[Compare the transcripts](https://alishbasaqlain.github.io/edge-workload-bench/) · [Python benchmark](https://github.com/alishbasaqlain/edge-workload-bench) · [All 72 readings](https://github.com/alishbasaqlain/edge-workload-bench/blob/main/examples/ocr-study.json)
+The flower in my banner plots all 72 readings. Each dot marks a misread ID. From the centre out, I counted **0 at 16 px**, **5 at 24 px** and **9 at 32 px**.
+
+**[Compare transcripts](https://alishbasaqlain.github.io/edge-workload-bench/)** · [Python source](https://github.com/alishbasaqlain/edge-workload-bench) · [Raw results](https://github.com/alishbasaqlain/edge-workload-bench/blob/main/examples/ocr-study.json)
 
 ## Private projects
 
-**Immigration forms.** I built a workflow that uses AI to extract facts from documents and turns them into editable PDF drafts for staff. My code could read a phone number back from a saved PDF while Acrobat still hid the boxes. [How I test for that now](https://github.com/alishbasaqlain/alishbasaqlain/blob/main/notes/pdf-review.md)
+**Immigration forms** · I built a Python workflow that extracts facts from documents and fills editable PDFs for staff to review. I wrote about [a phone number my code could read but staff couldn’t see in Acrobat](https://github.com/alishbasaqlain/alishbasaqlain/blob/main/notes/pdf-review.md).
 
-**RequestFlow.** I'm building a Next.js and Postgres app for bookkeepers who need to follow up on missing client documents every month. The demo uses fictional clients and keeps outgoing email disabled.
+**RequestFlow** · I’m building a Next.js and PostgreSQL app for bookkeepers to track monthly document requests and follow up with clients about missing files.
 
-[LinkedIn](https://www.linkedin.com/in/alishbasaqlain/) · [saqlaina@mcmaster.ca](mailto:saqlaina@mcmaster.ca)
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/alishbasaqlain?tab=overview#js-contribution-activity-description">
+    <img src="https://streak-stats.demolab.com/?user=alishbasaqlain&amp;hide_border=true&amp;background=211D31&amp;stroke=51445D&amp;ring=FF987A&amp;fire=FF987A&amp;currStreakNum=FFF5DE&amp;sideNums=FFF5DE&amp;currStreakLabel=FFBAA4&amp;sideLabels=D4C4FF&amp;dates=CDC2DD&amp;date_format=j%20M%5B%20Y%5D&amp;mode=weekly" width="530" alt="Alishba Saqlain’s total GitHub contributions, current weekly streak and longest weekly streak" />
+  </a>
+</p>
+
+[`354f831`](https://github.com/alishbasaqlain/waybill-review/commit/354f831c7156711afbead75b16f96ad9304324c9) Flag duplicate bills even when the invoice numbers differ. [Waybill commits](https://github.com/alishbasaqlain/waybill-review/commits/main/)
+
+[`b341c91`](https://github.com/alishbasaqlain/edge-workload-bench/commit/b341c9125f5f5a8de2feaa5359c77d08c0bf4f78) Score order IDs and totals separately from the full transcript. [Benchmark commits](https://github.com/alishbasaqlain/edge-workload-bench/commits/main/)
