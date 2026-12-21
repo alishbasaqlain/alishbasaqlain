@@ -1,22 +1,23 @@
 # Alishba Saqlain
 
-I study software engineering at McMaster University. I build tools for people who spend part of their day checking one document against another.
+I study software engineering at McMaster University. I build full-stack tools for people who spend part of their day checking one document against another.
 
-My code could read a phone number back from a saved PDF while Acrobat still hid the boxes from the reviewer. [How I test for that bug now](https://github.com/alishbasaqlain/alishbasaqlain/blob/main/notes/pdf-review.md)
+## [Waybill Review](https://alishbasaqlain.github.io/waybill-review/)
 
-## Public projects
+A freight bill can have the right total and two wrong charges. Waybill checks the freight rate and waiting time separately. Try sample invoice **8842** to see how a dock receipt changes the bill by **$120**.
 
-**[Waybill Review](https://github.com/alishbasaqlain/waybill-review)** · Python, SQLite, JavaScript
+[Try the desk](https://alishbasaqlain.github.io/waybill-review/) · [Source code (Python, SQLite, JavaScript)](https://github.com/alishbasaqlain/waybill-review) · [10,000-invoice test](https://github.com/alishbasaqlain/waybill-review/blob/main/tests/test_volume.py)
 
-A freight invoice can have the right total and two wrong charges. I built a review desk that checks the freight rate and waiting time separately, then shows how the receipt changes the bill. [See the desk](https://github.com/alishbasaqlain/waybill-review/blob/main/docs/desk.png) or [read the tests](https://github.com/alishbasaqlain/waybill-review/blob/main/tests/test_review.py).
+## [Edge Workload Bench](https://alishbasaqlain.github.io/edge-workload-bench/)
 
-**[Edge Workload Bench](https://github.com/alishbasaqlain/edge-workload-bench)** · Python, Tesseract
+I started with a question about laptop performance and ended up looking at the difference between `0` and `O`. At 24 px, Tesseract averaged **99.80% text similarity** but misread **5 of 24 order IDs** in a synthetic batch. Switch to 16 px and see what happens to the first one.
 
-I wanted a better way to compare laptops for the work I actually do. This runs the same fictional orders through file parsing, database writes and optional OCR, and reports what came back correct alongside the timings.
+[Compare the transcripts](https://alishbasaqlain.github.io/edge-workload-bench/) · [Python benchmark](https://github.com/alishbasaqlain/edge-workload-bench) · [All 72 readings](https://github.com/alishbasaqlain/edge-workload-bench/blob/main/examples/ocr-study.json)
 
-## What I'm working on privately
+## Private projects
 
-- **Immigration forms** · I use AI to extract facts from documents and Python to prepare editable drafts. Staff can trace a value to its source, correct it and rebuild the PDF without another model call. [Design notes and test results](https://github.com/alishbasaqlain/alishbasaqlain/blob/main/notes/pdf-review.md)
-- **RequestFlow** · A Next.js and Postgres app for bookkeepers to track missing client documents and schedule follow-ups. The demo uses fictional clients and keeps outgoing email disabled.
+**Immigration forms.** I built a workflow that uses AI to extract facts from documents and turns them into editable PDF drafts for staff. My code could read a phone number back from a saved PDF while Acrobat still hid the boxes. [How I test for that now](https://github.com/alishbasaqlain/alishbasaqlain/blob/main/notes/pdf-review.md)
+
+**RequestFlow.** I'm building a Next.js and Postgres app for bookkeepers who need to follow up on missing client documents every month. The demo uses fictional clients and keeps outgoing email disabled.
 
 [LinkedIn](https://www.linkedin.com/in/alishbasaqlain/) · [saqlaina@mcmaster.ca](mailto:saqlaina@mcmaster.ca)
