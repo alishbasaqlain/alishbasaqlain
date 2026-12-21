@@ -1,4 +1,4 @@
-[![Alishba Saqlain · Software Engineering at McMaster University. The three rings plot order ID errors in my OCR experiment.](assets/ocr-plot.svg)](https://alishbasaqlain.github.io/edge-workload-bench/)
+![Alishba Saqlain](assets/masthead.svg)
 
 I’m a software engineering student at McMaster. I build full-stack tools for people who spend part of their day checking one document against another.
 
@@ -13,8 +13,6 @@ A freight invoice can have the right total and two wrong charges. I built a revi
 ## [Edge Workload Bench](https://alishbasaqlain.github.io/edge-workload-bench/)
 
 I set out to benchmark my laptop and ended up chasing the difference between `0` and `O`. At 24 px, Tesseract averaged **99.80% text similarity** but misread **5 of 24 order IDs**. Try switching the first order to 16 px.
-
-The flower in my banner plots all 72 readings. Each dot marks a misread ID. From the centre out, I counted **0 at 16 px**, **5 at 24 px** and **9 at 32 px**.
 
 **[Compare transcripts](https://alishbasaqlain.github.io/edge-workload-bench/)** · [Python source](https://github.com/alishbasaqlain/edge-workload-bench) · [Raw results](https://github.com/alishbasaqlain/edge-workload-bench/blob/main/examples/ocr-study.json)
 
