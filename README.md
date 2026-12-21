@@ -2,7 +2,18 @@
 
 I’m a software engineering student at McMaster University. I build full-stack web apps with **TypeScript, React, Next.js and PostgreSQL**. I also use **Python** for document processing and browser automation.
 
-[LinkedIn](https://www.linkedin.com/in/alishbasaqlain/) · [saqlaina@mcmaster.ca](mailto:saqlaina@mcmaster.ca) · [GitHub activity](#github-activity)
+**[Live demo](https://requestflow-lab.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/alishbasaqlain/) · [saqlaina@mcmaster.ca](mailto:saqlaina@mcmaster.ca) · [GitHub activity](#github-activity)
+
+## Tech stack
+
+<p align="center">
+  <img src="assets/stack/web.svg" width="352" alt="TypeScript, React, Next.js, Node.js" />
+  <img src="assets/stack/data.svg" width="352" alt="Python, PostgreSQL, SQLite, Stripe" />
+  <img src="assets/stack/browser.svg" width="352" alt="JavaScript, HTML5, CSS, Playwright" />
+  <img src="assets/stack/delivery.svg" width="352" alt="Git, Docker, GitHub Actions, Vercel" />
+  <img src="assets/stack/jvm.svg" width="352" alt="Java, Spring Boot, Maven, JUnit" />
+  <img src="assets/stack/languages.svg" width="352" alt="C, C++, C#, .NET" />
+</p>
 
 ## [RequestFlow Lab](https://requestflow-lab.vercel.app/)
 
