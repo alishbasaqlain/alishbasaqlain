@@ -1,61 +1,22 @@
-![Alishba Saqlain — Software Engineering at McMaster University](assets/profile-banner.svg)
-
 # Alishba Saqlain
 
-### 💫 About me
+I study software engineering at McMaster University. I build tools for people who spend part of their day checking one document against another.
 
-- 🎓 Software Engineering student at McMaster University, Ontario, Canada.
-- 🔭 Currently building automation software for document-heavy business workflows and experimenting with micro-SaaS.
-- 🌱 Exploring AI agents, software architecture, testing and deployment.
-- ⚡ I like the business side of engineering just as much as the technical side — figuring out what is worth building, what it costs to run and whether it actually saves someone time.
+My code could read a phone number back from a saved PDF while Acrobat still hid the boxes from the reviewer. [How I test for that bug now](https://github.com/alishbasaqlain/alishbasaqlain/blob/main/notes/pdf-review.md)
 
-### 🌐 Connect
+## Public projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alishbasaqlain/) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alishbasaqlain)
+**[Waybill Review](https://github.com/alishbasaqlain/waybill-review)** · Python, SQLite, JavaScript
 
-📫 **Reach me at:** [saqlaina@mcmaster.ca](mailto:saqlaina@mcmaster.ca)
+A freight invoice can have the right total and two wrong charges. I built a review desk that checks the freight rate and waiting time separately, then shows how the receipt changes the bill. [See the desk](https://github.com/alishbasaqlain/waybill-review/blob/main/docs/desk.png) or [read the tests](https://github.com/alishbasaqlain/waybill-review/blob/main/tests/test_review.py).
 
-## 🚀 What I'm building
+**[Edge Workload Bench](https://github.com/alishbasaqlain/edge-workload-bench)** · Python, Tesseract
 
-| Project | Focus |
-| :--- | :--- |
-| **Immigration workflow automation** | Document extraction, PDF form filling, validation and review workflows. |
-| **Intelligent document organizer** | Local document classification, file naming and case-package preparation. |
-| **MicroSaaS Studio** | Reusable infrastructure for small subscription-based business tools. Currently in development. |
+I wanted a better way to compare laptops for the work I actually do. This runs the same fictional orders through file parsing, database writes and optional OCR, and reports what came back correct alongside the timings.
 
-*Commercial repositories are private.*
+## What I'm working on privately
 
-## 💻 Tech stack
+- **Immigration forms** · I use AI to extract facts from documents and Python to prepare editable drafts. Staff can trace a value to its source, correct it and rebuild the PDF without another model call. [Design notes and test results](https://github.com/alishbasaqlain/alishbasaqlain/blob/main/notes/pdf-review.md)
+- **RequestFlow** · A Next.js and Postgres app for bookkeepers to track missing client documents and schedule follow-ups. The demo uses fictional clients and keeps outgoing email disabled.
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-004482?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C Sharp](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
-
-**Frameworks & development**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logoColor=white)
-
-## 📊 GitHub activity
-
-<p align="center">
-  <a href="https://github.com/alishbasaqlain">
-    <img src="https://streak-stats.demolab.com?user=alishbasaqlain&amp;theme=tokyonight&amp;hide_border=true&amp;date_format=j%20M%5B%20Y%5D" width="470" alt="Alishba Saqlain's GitHub contribution streak" />
-  </a>
-</p>
-
-<p align="center"><sub><a href="https://github.com/alishbasaqlain?tab=repositories">Repositories</a> · <a href="https://www.linkedin.com/in/alishbasaqlain/">LinkedIn</a></sub></p>
+[LinkedIn](https://www.linkedin.com/in/alishbasaqlain/) · [saqlaina@mcmaster.ca](mailto:saqlaina@mcmaster.ca)
