@@ -1,32 +1,33 @@
 ![Alishba Saqlain](assets/masthead.svg)
 
-I’m a software engineering student at McMaster. I build full-stack web apps and browser automation. I’m especially interested in what happens when a receipt goes missing, a bill arrives twice or a scanner misreads one digit.
+I’m a software engineering student at McMaster University. I build full-stack web apps with **TypeScript, React, Next.js and PostgreSQL**. I also use **Python** for document processing and browser automation.
 
 [LinkedIn](https://www.linkedin.com/in/alishbasaqlain/) · [saqlaina@mcmaster.ca](mailto:saqlaina@mcmaster.ca) · [GitHub activity](#github-activity)
 
-## [Waybill Review](https://alishbasaqlain.github.io/waybill-review/)
+## [RequestFlow Lab](https://requestflow-lab.vercel.app/)
 
-A freight invoice can have the right total and two wrong charges. I built a review desk that checks each charge against the purchase order and dock receipt. On sample invoice **8842**, the receipt reveals a **CAD 120 overcharge** for waiting time.
+A bookkeeper queues a reminder. The client submits the last statement a minute later. Should the email still go out?
 
-**[Try the demo](https://alishbasaqlain.github.io/waybill-review/)** · [Python, SQLite & JavaScript](https://github.com/alishbasaqlain/waybill-review) · [10,000-invoice test](https://github.com/alishbasaqlain/waybill-review/blob/main/tests/test_volume.py)
+**[Try the live app](https://requestflow-lab.vercel.app/)** · [Source code](https://github.com/alishbasaqlain/requestflow-lab) · [Architecture](https://github.com/alishbasaqlain/requestflow-lab/blob/main/docs/architecture.md) · [Tests](https://github.com/alishbasaqlain/requestflow-lab/actions/workflows/verify.yml)
 
-## [Marquee Relay](https://github.com/alishbasaqlain/marquee-relay)
+Choose **Try client view → Submit sample → Return to desk**. The reminder disappears from the queue, but the statement still needs approval. Open a second tab before approving it and try saving two different decisions. PostgreSQL accepts the first and the app asks the other reviewer to check the newer version.
 
-What happens if a calendar saves a show but the browser never gets a confirmation? I simulated that failure with two local calendars. After a restart, my Playwright worker recovered the missing receipt and skipped two confirmed submissions. The calendars still held **three listings**, with no duplicates.
+[![RequestFlow Lab showing seven sample clients, a missing statement and one queued reminder](https://raw.githubusercontent.com/alishbasaqlain/requestflow-lab/main/docs/desk.png)](https://requestflow-lab.vercel.app/)
 
-**[Read the one-page report](https://github.com/alishbasaqlain/marquee-relay/blob/main/Marquee-Relay.pdf)** · [Python, Playwright & SQLite](https://github.com/alishbasaqlain/marquee-relay) · [Browser test](https://github.com/alishbasaqlain/marquee-relay/blob/main/test_browser.py)
+This is a public demo of a workflow from my private bookkeeping project. Each visitor gets a separate workspace with fictional records. Email stays in the demo outbox.
 
-## [Edge Workload Bench](https://alishbasaqlain.github.io/edge-workload-bench/)
+## More projects
 
-I set out to benchmark my laptop and ended up chasing the difference between `0` and `O`. At 24 px, Tesseract averaged **99.80% text similarity** but misread **5 of 24 order IDs**. Try switching the first order to 16 px.
+| Project | What to look for |
+| --- | --- |
+| [Waybill Review](https://github.com/alishbasaqlain/waybill-review) · Python, JavaScript, SQLite | A bill can have the right total and two wrong charges. [Inspect invoice 8842](https://alishbasaqlain.github.io/waybill-review/) or [see the 10,000-invoice test](https://github.com/alishbasaqlain/waybill-review/blob/main/tests/test_volume.py). |
+| [Marquee Relay](https://github.com/alishbasaqlain/marquee-relay) · Playwright, Python | The calendar saved a show and lost the receipt. [See how the worker recovered](https://github.com/alishbasaqlain/marquee-relay/blob/main/Marquee-Relay.pdf) without posting a duplicate. |
+| [Kiln Book](https://github.com/alishbasaqlain/kiln-book) · JavaScript | A ceramics studio has eight wheels and a request for twelve seats. [See how a reply changes the follow-up queue](https://github.com/alishbasaqlain/kiln-book/blob/main/Kiln-Book.pdf). |
+| [Edge Workload Bench](https://github.com/alishbasaqlain/edge-workload-bench) · Python, Tesseract | At 24 px, text similarity averaged 99.80%, but 5 of 24 order IDs were wrong. [Compare the 72 transcripts](https://alishbasaqlain.github.io/edge-workload-bench/). |
 
-**[Compare transcripts](https://alishbasaqlain.github.io/edge-workload-bench/)** · [Python source](https://github.com/alishbasaqlain/edge-workload-bench) · [Raw results](https://github.com/alishbasaqlain/edge-workload-bench/blob/main/examples/ocr-study.json)
+## From my work on immigration forms
 
-## Private projects
-
-**Immigration forms** · I built a Python workflow that extracts facts from documents and fills editable PDFs for staff to review. I wrote about [a phone number my code could read but staff couldn’t see in Acrobat](https://github.com/alishbasaqlain/alishbasaqlain/blob/main/notes/pdf-review.md).
-
-**RequestFlow** · I’m building a Next.js and PostgreSQL app for bookkeepers to track monthly document requests and follow up with clients about missing files.
+My Python code could read a phone number from a saved PDF while Acrobat hid the field from the reviewer. [I wrote up the bug and the regression test](https://github.com/alishbasaqlain/alishbasaqlain/blob/main/notes/pdf-review.md) using fictional records. Across three synthetic runs, all 345 written values matched on read-back. That check measures what survived the save. Extraction accuracy needs a separate comparison with the source documents.
 
 ## GitHub activity
 
@@ -35,6 +36,8 @@ I set out to benchmark my laptop and ended up chasing the difference between `0`
     <img src="https://streak-stats.demolab.com/?user=alishbasaqlain&amp;hide_border=true&amp;background=211D31&amp;stroke=51445D&amp;ring=FF987A&amp;fire=FF987A&amp;currStreakNum=FFF5DE&amp;sideNums=FFF5DE&amp;currStreakLabel=FFBAA4&amp;sideLabels=D4C4FF&amp;dates=CDC2DD&amp;date_format=j%20M%5B%20Y%5D&amp;mode=weekly" width="530" alt="Alishba Saqlain’s total GitHub contributions, current weekly streak and longest weekly streak" />
   </a>
 </p>
+
+[`17f86c4`](https://github.com/alishbasaqlain/requestflow-lab/commit/17f86c43d0dadb02e6c234cca741634a76933e62) Scope client sessions and test concurrent decisions. [RequestFlow commits](https://github.com/alishbasaqlain/requestflow-lab/commits/main/)
 
 [`354f831`](https://github.com/alishbasaqlain/waybill-review/commit/354f831c7156711afbead75b16f96ad9304324c9) Flag duplicate bills even when the invoice numbers differ. [Waybill commits](https://github.com/alishbasaqlain/waybill-review/commits/main/)
 
